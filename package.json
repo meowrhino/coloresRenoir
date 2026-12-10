@@ -1,0 +1,12 @@
+{
+  "name": "colores-renoir",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "importar": "node tools/importar.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
