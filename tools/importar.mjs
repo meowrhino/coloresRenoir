@@ -2,7 +2,7 @@
 // solo fecha, hora, un nombre inventado y los códigos (que son colores).
 // Los nombres de verdad no salen de aquí.
 //   node tools/importar.mjs "/ruta/al/WhatsApp Chat - renoir"
-import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 
@@ -18,22 +18,28 @@ const INVENTADOS = ['lola', 'bruno', 'iris', 'nil', 'olga', 'teo', 'greta', 'pau
   'noa', 'quim', 'irene', 'max', 'clara', 'leo', 'ada', 'biel', 'júlia', 'oriol', 'sara', 'jan',
   'rita', 'pol', 'aina', 'gael', 'mia', 'roc', 'emma', 'dani', 'nora', 'ivan', 'tina', 'arlet'];
 
-// 1. OCR de las capturas (Vision de macOS), una vez por archivo
-const fotos = readdirSync(carpeta).filter((f) => /\.(jpe?g|png)$/i.test(f));
-const ocr = {};
-if (fotos.length) {
-  const salida = execFileSync('swift', [new URL('./ocr.swift', import.meta.url).pathname, ...fotos.map((f) => join(carpeta, f))],
+// 1. OCR de las capturas (Vision de macOS). Se guarda en .cache/ocr.json (fuera de git):
+// la segunda vez solo lee las fotos nuevas, y se puede buscar en él qué ha leído
+const cache = new URL('../.cache/ocr.json', import.meta.url);
+const ocr = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : {};
+const nuevas = readdirSync(carpeta).filter((f) => /\.(jpe?g|png)$/i.test(f) && !(f in ocr));
+if (nuevas.length) {
+  const salida = execFileSync('swift', [new URL('./ocr.swift', import.meta.url).pathname, ...nuevas.map((f) => join(carpeta, f))],
     { encoding: 'utf8', maxBuffer: 1 << 26 });
   for (const linea of salida.trim().split('\n')) {
     const [archivo, texto = ''] = linea.split('\t');
-    ocr[archivo] = texto;
+    if (texto !== 'ERROR') ocr[archivo] = texto;
   }
+  mkdirSync(new URL('../.cache/', import.meta.url), { recursive: true });
+  writeFileSync(cache, JSON.stringify(ocr, null, 1));
 }
 
 // El OCR confunde letras: cirílicas que parecen latinas, y la O por el 0 (en hex no hay O)
 const CIRILICAS = { 'А': 'A', 'В': 'B', 'С': 'C', 'Е': 'E', 'З': '3', 'О': 'O', 'Б': '6' };
 export function codigos(texto, esOcr) {
   if (esOcr) texto = texto.replace(/[АВСЕЗОБ]/g, (c) => CIRILICAS[c]);
+  // el localizador de la reserva también tiene 6 caracteres, pero no es un código del cine
+  texto = texto.replace(/localizador:?\s*\S+/gi, '');
   const vistos = [];
   // 6 caracteres sueltos (ni pegados a otra letra ni a "_", que es el nombre de un archivo)
   for (const [, t] of texto.matchAll(/(?<![\p{L}\p{N}_])([0-9A-FO]{6})(?![\p{L}\p{N}_])/gu)) {

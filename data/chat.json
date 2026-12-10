@@ -3,471 +3,1516 @@
   "url": "https://meowrhino.github.io/coloresRenoir/",
   "messages": [
     {
+      "date": "2024-06-25",
+      "time": "15:39",
+      "from": "lola",
+      "colors": [
+        "91CF86",
+        "147BFF"
+      ]
+    },
+    {
+      "date": "2024-06-25",
+      "time": "15:39",
+      "from": "lola",
+      "colors": [
+        "91CF86",
+        "147BFF"
+      ]
+    },
+    {
+      "date": "2024-06-25",
+      "time": "17:56",
+      "from": "bruno",
+      "colors": [
+        "A14541"
+      ]
+    },
+    {
+      "date": "2024-06-26",
+      "time": "16:27",
+      "from": "lola",
+      "colors": [
+        "427A01",
+        "8EE006",
+        "9B846D"
+      ]
+    },
+    {
+      "date": "2024-07-15",
+      "time": "15:21",
+      "from": "iris",
+      "colors": [
+        "A5DB18",
+        "9C0289",
+        "5B1DED",
+        "B4C41E"
+      ]
+    },
+    {
+      "date": "2024-07-28",
+      "time": "17:42",
+      "from": "nil",
+      "colors": [
+        "933168",
+        "12D319",
+        "82E038"
+      ]
+    },
+    {
+      "date": "2024-08-01",
+      "time": "15:46",
+      "from": "olga",
+      "colors": [
+        "7B0556",
+        "7E97B7"
+      ]
+    },
+    {
+      "date": "2024-08-25",
+      "time": "22:28",
+      "from": "greta",
+      "colors": [
+        "423104",
+        "88D9B3"
+      ]
+    },
+    {
+      "date": "2024-08-29",
+      "time": "00:38",
+      "from": "pau",
+      "colors": [
+        "257DCF",
+        "444BAC",
+        "E940B9"
+      ]
+    },
+    {
+      "date": "2024-09-04",
+      "time": "22:40",
+      "from": "manu",
+      "colors": [
+        "26AEBD",
+        "A243A9"
+      ]
+    },
+    {
+      "date": "2024-09-04",
+      "time": "22:41",
+      "from": "vera",
+      "colors": [
+        "26AEBD",
+        "A243A9"
+      ]
+    },
+    {
+      "date": "2024-09-05",
+      "time": "18:51",
+      "from": "iris",
+      "colors": [
+        "23F322",
+        "519A26"
+      ]
+    },
+    {
+      "date": "2024-09-07",
+      "time": "13:48",
+      "from": "hugo",
+      "colors": [
+        "A6064E",
+        "38E629"
+      ]
+    },
+    {
+      "date": "2024-09-20",
+      "time": "15:27",
+      "from": "noa",
+      "colors": [
+        "B65741"
+      ]
+    },
+    {
+      "date": "2024-10-07",
+      "time": "15:54",
+      "from": "iris",
+      "colors": [
+        "3535C2",
+        "416506"
+      ]
+    },
+    {
+      "date": "2024-10-09",
+      "time": "20:19",
+      "from": "quim",
+      "colors": [
+        "B4D16A",
+        "E58D21"
+      ]
+    },
+    {
+      "date": "2024-10-11",
+      "time": "16:51",
+      "from": "irene",
+      "colors": [
+        "860DD7",
+        "D34C9D",
+        "4E19C8"
+      ]
+    },
+    {
+      "date": "2024-10-13",
+      "time": "12:15",
+      "from": "clara",
+      "colors": [
+        "D327C8",
+        "4547AC",
+        "CF63AE"
+      ]
+    },
+    {
+      "date": "2024-10-13",
+      "time": "13:28",
+      "from": "irene",
+      "colors": [
+        "D327C8",
+        "4547AC",
+        "CF63AE"
+      ]
+    },
+    {
+      "date": "2024-10-17",
+      "time": "10:31",
+      "from": "greta",
+      "colors": [
+        "5A4197",
+        "C2E7EE",
+        "C1BD3A"
+      ]
+    },
+    {
+      "date": "2024-10-18",
+      "time": "12:02",
+      "from": "hugo",
+      "colors": [
+        "CC3DC0",
+        "0D0096"
+      ]
+    },
+    {
+      "date": "2024-10-19",
+      "time": "16:23",
+      "from": "pau",
+      "colors": [
+        "9031B6",
+        "746B5F"
+      ]
+    },
+    {
+      "date": "2024-10-21",
+      "time": "10:47",
+      "from": "manu",
+      "colors": [
+        "4780AE"
+      ]
+    },
+    {
+      "date": "2024-10-21",
+      "time": "12:35",
+      "from": "leo",
+      "colors": [
+        "2DB42E"
+      ]
+    },
+    {
+      "date": "2024-10-22",
+      "time": "10:31",
+      "from": "biel",
+      "colors": [
+        "06A8D9",
+        "ED1352"
+      ]
+    },
+    {
+      "date": "2024-10-23",
+      "time": "22:40",
+      "from": "manu",
+      "colors": [
+        "2EE860",
+        "7840F4",
+        "ED7CD6"
+      ]
+    },
+    {
+      "date": "2024-10-23",
+      "time": "23:21",
+      "from": "biel",
+      "colors": [
+        "1989F1"
+      ]
+    },
+    {
+      "date": "2024-10-23",
+      "time": "23:36",
+      "from": "irene",
+      "colors": [
+        "2036EB"
+      ]
+    },
+    {
+      "date": "2024-10-24",
+      "time": "10:41",
+      "from": "júlia",
+      "colors": [
+        "BF0CE5",
+        "E97BFD",
+        "0F14DD",
+        "FA4869",
+        "EDE7E8",
+        "9E9540"
+      ]
+    },
+    {
+      "date": "2024-10-24",
+      "time": "10:41",
+      "from": "júlia",
+      "colors": [
+        "2E4843",
+        "44B666",
+        "9B7A4C",
+        "D7D671"
+      ]
+    },
+    {
+      "date": "2024-10-25",
+      "time": "10:36",
+      "from": "nil",
+      "colors": [
+        "D70A6F",
+        "368BAE"
+      ]
+    },
+    {
+      "date": "2024-10-27",
+      "time": "17:23",
+      "from": "quim",
+      "colors": [
+        "168161",
+        "F95651"
+      ]
+    },
+    {
+      "date": "2024-11-02",
+      "time": "18:58",
+      "from": "greta",
+      "colors": [
+        "B4A8B5",
+        "DA4824"
+      ]
+    },
+    {
+      "date": "2024-11-04",
+      "time": "21:43",
+      "from": "irene",
+      "colors": [
+        "A5A9D5",
+        "7BF1EE"
+      ]
+    },
+    {
+      "date": "2024-11-09",
+      "time": "20:06",
+      "from": "quim",
+      "colors": [
+        "1B5624",
+        "9D432D"
+      ]
+    },
+    {
+      "date": "2024-11-10",
+      "time": "17:21",
+      "from": "quim",
+      "colors": [
+        "CAE18E",
+        "1EC793"
+      ]
+    },
+    {
+      "date": "2024-11-16",
+      "time": "18:29",
+      "from": "greta",
+      "colors": [
+        "7541C8",
+        "B0A2D1"
+      ]
+    },
+    {
+      "date": "2024-11-21",
+      "time": "20:36",
+      "from": "vera",
+      "colors": [
+        "004DC3",
+        "1D0CD3"
+      ]
+    },
+    {
+      "date": "2024-11-28",
+      "time": "13:58",
+      "from": "iris",
+      "colors": [
+        "323E38",
+        "B62626"
+      ]
+    },
+    {
+      "date": "2024-11-29",
+      "time": "12:53",
+      "from": "hugo",
+      "colors": [
+        "7B4B9A",
+        "030466"
+      ]
+    },
+    {
+      "date": "2024-12-06",
+      "time": "17:37",
+      "from": "júlia",
+      "colors": [
+        "4A4274",
+        "2877AE"
+      ]
+    },
+    {
+      "date": "2024-12-10",
+      "time": "09:43",
+      "from": "hugo",
+      "colors": [
+        "E6111A",
+        "C12E2C"
+      ]
+    },
+    {
+      "date": "2024-12-12",
+      "time": "10:42",
+      "from": "lola",
+      "colors": [
+        "254141",
+        "C50716",
+        "1F0766"
+      ]
+    },
+    {
+      "date": "2024-12-24",
+      "time": "15:23",
+      "from": "lola",
+      "colors": [
+        "5CF6E7",
+        "C8477B"
+      ]
+    },
+    {
+      "date": "2024-12-29",
+      "time": "16:27",
+      "from": "olga",
+      "colors": [
+        "15A8FF",
+        "0A3D78",
+        "3BDB3E"
+      ]
+    },
+    {
+      "date": "2025-01-05",
+      "time": "15:39",
+      "from": "pau",
+      "colors": [
+        "8761EC",
+        "75FCF2",
+        "392EE7"
+      ]
+    },
+    {
+      "date": "2025-01-08",
+      "time": "18:21",
+      "from": "júlia",
+      "colors": [
+        "B0026B",
+        "03BBF2"
+      ]
+    },
+    {
+      "date": "2025-01-11",
+      "time": "16:58",
+      "from": "lola",
+      "colors": [
+        "03BBF2"
+      ]
+    },
+    {
+      "date": "2025-01-11",
+      "time": "16:58",
+      "from": "lola",
+      "colors": [
+        "01B919",
+        "B96036"
+      ]
+    },
+    {
+      "date": "2025-01-11",
+      "time": "19:39",
+      "from": "clara",
+      "colors": [
+        "7F06CB",
+        "A4CF71",
+        "F24C12",
+        "E063F8",
+        "F7C62A",
+        "344426"
+      ]
+    },
+    {
+      "date": "2025-01-16",
+      "time": "17:40",
+      "from": "lola",
+      "colors": [
+        "A4CF71",
+        "F24C12",
+        "E063F8",
+        "F7C62A",
+        "344426"
+      ]
+    },
+    {
+      "date": "2025-01-16",
+      "time": "17:40",
+      "from": "lola",
+      "colors": [
+        "6A1C6F"
+      ]
+    },
+    {
+      "date": "2025-01-17",
+      "time": "11:19",
+      "from": "oriol",
+      "colors": [
+        "82B4C9",
+        "74337A"
+      ]
+    },
+    {
+      "date": "2025-01-18",
+      "time": "15:07",
+      "from": "irene",
+      "colors": [
+        "B48E5B",
+        "6061A1"
+      ]
+    },
+    {
+      "date": "2025-01-20",
+      "time": "13:36",
+      "from": "júlia",
+      "colors": []
+    },
+    {
+      "date": "2025-01-21",
+      "time": "12:10",
+      "from": "leo",
+      "colors": [
+        "68CE09",
+        "AB556E",
+        "D5B65F",
+        "3CBDB0",
+        "9AF3DE",
+        "0196C7"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "time": "12:12",
+      "from": "leo",
+      "colors": [
+        "A90346",
+        "65392A"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "time": "19:11",
+      "from": "sara",
+      "colors": [
+        "0196C7"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "time": "19:12",
+      "from": "noa",
+      "colors": [
+        "68CE09",
+        "AB556E",
+        "D5B65F",
+        "3CBDB0",
+        "9AF3DE",
+        "0196C7"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "time": "19:12",
+      "from": "noa",
+      "colors": [
+        "A1FD21"
+      ]
+    },
+    {
+      "date": "2025-01-21",
+      "time": "19:27",
+      "from": "sara",
+      "colors": [
+        "0D268A"
+      ]
+    },
+    {
+      "date": "2025-01-22",
+      "time": "17:00",
+      "from": "oriol",
+      "colors": [
+        "CA6571",
+        "FD2B64",
+        "BE8D00"
+      ]
+    },
+    {
+      "date": "2025-01-23",
+      "time": "15:08",
+      "from": "jan",
+      "colors": [
+        "B62BAD",
+        "1A68F0"
+      ]
+    },
+    {
+      "date": "2025-01-28",
+      "time": "09:01",
+      "from": "irene",
+      "colors": [
+        "BC58D0",
+        "70ABF6"
+      ]
+    },
+    {
+      "date": "2025-01-28",
+      "time": "18:58",
+      "from": "júlia",
+      "colors": [
+        "A7797E",
+        "6410BE"
+      ]
+    },
+    {
+      "date": "2025-02-01",
+      "time": "14:10",
+      "from": "lola",
+      "colors": [
+        "157F2A",
+        "B30DA0"
+      ]
+    },
+    {
+      "date": "2025-02-01",
+      "time": "14:18",
+      "from": "clara",
+      "colors": [
+        "AC67F5",
+        "2FF724",
+        "AB1FFF"
+      ]
+    },
+    {
+      "date": "2025-02-03",
+      "time": "15:08",
+      "from": "júlia",
+      "colors": []
+    },
+    {
+      "date": "2025-02-09",
+      "time": "17:39",
+      "from": "pau",
+      "colors": [
+        "333B3C",
+        "A72767",
+        "54FE78"
+      ]
+    },
+    {
+      "date": "2025-02-10",
+      "time": "18:18",
+      "from": "noa",
+      "colors": [
+        "A904F5",
+        "9A5B8F"
+      ]
+    },
+    {
+      "date": "2025-02-12",
+      "time": "07:42",
+      "from": "lola",
+      "colors": [
+        "A9D6AF",
+        "AC9623"
+      ]
+    },
+    {
+      "date": "2025-03-04",
+      "time": "11:18",
+      "from": "greta",
+      "colors": [
+        "A2685C",
+        "610925"
+      ]
+    },
+    {
+      "date": "2025-03-04",
+      "time": "11:34",
+      "from": "quim",
+      "colors": [
+        "570870",
+        "1AE246"
+      ]
+    },
+    {
+      "date": "2025-03-06",
+      "time": "16:59",
+      "from": "bruno",
+      "colors": [
+        "570870",
+        "912BC9"
+      ]
+    },
+    {
+      "date": "2025-03-09",
+      "time": "11:37",
+      "from": "júlia",
+      "colors": [
+        "8AE07D",
+        "34405C"
+      ]
+    },
+    {
+      "date": "2025-03-09",
+      "time": "13:15",
+      "from": "lola",
+      "colors": [
+        "874328",
+        "5293F8",
+        "07CEA8"
+      ]
+    },
+    {
+      "date": "2025-03-11",
+      "time": "22:52",
+      "from": "júlia",
+      "colors": [
+        "48BD2B",
+        "3B2321"
+      ]
+    },
+    {
+      "date": "2025-03-13",
+      "time": "14:25",
+      "from": "noa",
+      "colors": [
+        "DB5C50",
+        "534A0C"
+      ]
+    },
+    {
+      "date": "2025-03-17",
+      "time": "18:53",
+      "from": "noa",
+      "colors": [
+        "9C1F36"
+      ]
+    },
+    {
+      "date": "2025-03-17",
+      "time": "18:54",
+      "from": "oriol",
+      "colors": [
+        "932A4D",
+        "BB5952",
+        "914922",
+        "C8CEFD"
+      ]
+    },
+    {
+      "date": "2025-03-18",
+      "time": "16:45",
+      "from": "júlia",
+      "colors": [
+        "78664B",
+        "EB721A"
+      ]
+    },
+    {
+      "date": "2025-04-08",
+      "time": "23:01",
+      "from": "greta",
+      "colors": [
+        "04A59D",
+        "365FE7"
+      ]
+    },
+    {
+      "date": "2025-04-11",
+      "time": "19:00",
+      "from": "júlia",
+      "colors": [
+        "41B7DC",
+        "057CA5"
+      ]
+    },
+    {
+      "date": "2025-04-14",
+      "time": "15:34",
+      "from": "noa",
+      "colors": [
+        "A70207"
+      ]
+    },
+    {
+      "date": "2025-04-27",
+      "time": "18:47",
+      "from": "greta",
+      "colors": [
+        "BB5481",
+        "AB6C68"
+      ]
+    },
+    {
+      "date": "2025-04-27",
+      "time": "22:32",
+      "from": "noa",
+      "colors": [
+        "466C4A"
+      ]
+    },
+    {
+      "date": "2025-05-07",
+      "time": "20:02",
+      "from": "iris",
+      "colors": [
+        "F87C91",
+        "440B58"
+      ]
+    },
+    {
       "date": "2025-05-24",
       "time": "21:24",
-      "from": "lola",
-      "colors": []
+      "from": "iris",
+      "colors": [
+        "D9AE09",
+        "61666C",
+        "C17E5B",
+        "1E0224"
+      ]
     },
     {
       "date": "2025-05-29",
       "time": "19:06",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "DE6332",
+        "89D3EE"
+      ]
     },
     {
       "date": "2025-06-01",
       "time": "20:08",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "16FE87",
+        "86322B"
+      ]
     },
     {
       "date": "2025-06-08",
       "time": "17:53",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "2AB27C",
+        "67931B",
+        "3A3A31",
+        "037892"
+      ]
     },
     {
       "date": "2025-06-09",
       "time": "12:05",
-      "from": "nil",
-      "colors": []
+      "from": "jan",
+      "colors": [
+        "D2FE4F",
+        "A8ECD3"
+      ]
     },
     {
       "date": "2025-06-09",
       "time": "12:06",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "7FF113",
+        "360709"
+      ]
     },
     {
       "date": "2025-06-09",
       "time": "15:16",
-      "from": "greta",
-      "colors": []
+      "from": "júlia",
+      "colors": [
+        "DB2F98",
+        "4F2F1E"
+      ]
     },
     {
       "date": "2025-06-09",
       "time": "15:51",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "1A96E9",
+        "F2828B"
+      ]
     },
     {
       "date": "2025-06-18",
       "time": "09:57",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "298FAF",
+        "C639D0"
+      ]
     },
     {
       "date": "2025-06-18",
       "time": "09:57",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "4F6635"
+      ]
     },
     {
       "date": "2025-06-19",
       "time": "10:19",
-      "from": "vera",
-      "colors": []
+      "from": "pol",
+      "colors": [
+        "F7517C",
+        "BA3C4C"
+      ]
     },
     {
       "date": "2025-06-21",
       "time": "21:36",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "4A1764",
+        "BD1C2B",
+        "20F125",
+        "F35D3D"
+      ]
     },
     {
       "date": "2025-06-24",
       "time": "11:42",
-      "from": "noa",
-      "colors": []
+      "from": "olga",
+      "colors": [
+        "35FFE7",
+        "57326B",
+        "47D0CB"
+      ]
     },
     {
       "date": "2025-06-24",
       "time": "17:48",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "34BB81",
+        "16E254"
+      ]
     },
     {
       "date": "2025-08-24",
       "time": "17:49",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "775C87",
+        "EAEA41"
+      ]
     },
     {
       "date": "2025-08-31",
       "time": "09:32",
-      "from": "quim",
-      "colors": []
+      "from": "pau",
+      "colors": [
+        "A95F37",
+        "E44FD6"
+      ]
     },
     {
       "date": "2025-09-02",
       "time": "13:44",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "CDED66",
+        "FA4644",
+        "4318D7",
+        "51B1DC",
+        "C932AD"
+      ]
     },
     {
       "date": "2025-09-08",
       "time": "11:26",
-      "from": "vera",
-      "colors": []
+      "from": "pol",
+      "colors": [
+        "C5C040",
+        "095AD5",
+        "4384CA"
+      ]
     },
     {
       "date": "2025-09-08",
       "time": "18:38",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "2B4906"
+      ]
     },
     {
       "date": "2025-09-08",
       "time": "18:39",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "7E6DD3",
+        "166364"
+      ]
     },
     {
       "date": "2025-09-08",
       "time": "19:03",
-      "from": "nil",
-      "colors": []
+      "from": "jan",
+      "colors": [
+        "A87C05",
+        "FEC843"
+      ]
     },
     {
       "date": "2025-09-12",
       "time": "16:41",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "A843AC",
+        "323C92"
+      ]
     },
     {
       "date": "2025-09-14",
       "time": "16:27",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "AD774B",
+        "2F21B1"
+      ]
     },
     {
       "date": "2025-09-21",
       "time": "12:32",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "CD3CCC",
+        "8397E4"
+      ]
     },
     {
       "date": "2025-09-27",
       "time": "19:50",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "0B119C",
+        "BD24F0",
+        "67F0EC"
+      ]
     },
     {
       "date": "2025-09-28",
       "time": "00:09",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "563A67",
+        "0F891F"
+      ]
     },
     {
       "date": "2025-10-10",
       "time": "08:40",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "E28189",
+        "11C720"
+      ]
     },
     {
       "date": "2025-10-12",
       "time": "18:14",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "1C2B6A"
+      ]
     },
     {
       "date": "2025-10-19",
       "time": "14:22",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "3C5D49",
+        "C507A1",
+        "E0F66F"
+      ]
     },
     {
       "date": "2025-10-26",
       "time": "19:23",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "55C418",
+        "6FC648",
+        "54A84D"
+      ]
     },
     {
       "date": "2025-10-28",
       "time": "21:03",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "30F4E4",
+        "6C0BB5"
+      ]
     },
     {
       "date": "2025-11-08",
       "time": "19:40",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "EEBA63",
+        "E4FC6D"
+      ]
     },
     {
       "date": "2025-11-08",
       "time": "19:40",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "79550C"
+      ]
     },
     {
       "date": "2025-11-11",
       "time": "09:11",
-      "from": "lola",
-      "colors": []
+      "from": "iris",
+      "colors": [
+        "00AEDA",
+        "36819F"
+      ]
     },
     {
       "date": "2025-11-11",
       "time": "17:40",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "E7B9B5"
+      ]
     },
     {
       "date": "2025-11-11",
       "time": "19:49",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "22E0C7"
+      ]
     },
     {
       "date": "2025-11-15",
       "time": "16:55",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "C63B38",
+        "DAF61D"
+      ]
     },
     {
       "date": "2025-11-16",
       "time": "17:20",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "E969BB",
+        "DE7C65"
+      ]
     },
     {
       "date": "2025-11-19",
       "time": "20:39",
       "from": "leo",
-      "colors": []
+      "colors": [
+        "A80100",
+        "B67F33",
+        "382924"
+      ]
     },
     {
       "date": "2025-11-22",
       "time": "16:41",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "E5FF2A",
+        "DF30CC"
+      ]
     },
     {
       "date": "2025-11-23",
       "time": "15:23",
-      "from": "biel",
-      "colors": []
+      "from": "irene",
+      "colors": [
+        "1DD45C",
+        "7D47C1"
+      ]
     },
     {
       "date": "2025-11-23",
       "time": "19:56",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "764B8C",
+        "BFE492",
+        "927F18"
+      ]
     },
     {
       "date": "2025-11-25",
       "time": "16:05",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "C7E087",
+        "32B957"
+      ]
     },
     {
       "date": "2025-11-25",
       "time": "16:06",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "CBDB6B",
+        "4D3500"
+      ]
     },
     {
       "date": "2025-11-26",
       "time": "11:30",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "653A01",
+        "2307D7",
+        "348992"
+      ]
     },
     {
       "date": "2025-12-10",
       "time": "12:25",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "9C6FEC",
+        "FC3DDB",
+        "8FD737"
+      ]
     },
     {
       "date": "2025-12-14",
       "time": "16:32",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "45B412",
+        "DEF5DB"
+      ]
     },
     {
       "date": "2025-12-22",
       "time": "11:29",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "01B975",
+        "FD081E",
+        "174710",
+        "962C7E"
+      ]
     },
     {
       "date": "2025-12-26",
       "time": "09:46",
-      "from": "júlia",
-      "colors": []
+      "from": "hugo",
+      "colors": [
+        "B14476",
+        "C5F707"
+      ]
     },
     {
       "date": "2026-01-14",
       "time": "21:04",
-      "from": "oriol",
-      "colors": []
+      "from": "aina",
+      "colors": [
+        "89B8E1",
+        "F94A73"
+      ]
     },
     {
       "date": "2026-01-15",
       "time": "12:13",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "6A1A6F",
+        "2B14D0"
+      ]
     },
     {
       "date": "2026-01-15",
       "time": "12:39",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "CED8E7",
+        "82DE92"
+      ]
     },
     {
       "date": "2026-01-21",
       "time": "22:39",
-      "from": "quim",
-      "colors": []
+      "from": "pau",
+      "colors": [
+        "3592C4",
+        "5F662B"
+      ]
     },
     {
       "date": "2026-01-22",
       "time": "22:16",
-      "from": "oriol",
-      "colors": []
+      "from": "aina",
+      "colors": [
+        "0217E5",
+        "A5265B"
+      ]
     },
     {
       "date": "2026-01-22",
       "time": "23:01",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "433691",
+        "7760DD"
+      ]
     },
     {
       "date": "2026-01-23",
       "time": "17:34",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "578BF2"
+      ]
     },
     {
       "date": "2026-02-01",
       "time": "22:53",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "6BE734",
+        "F20DA4"
+      ]
     },
     {
       "date": "2026-02-02",
       "time": "15:32",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "FC28AA"
+      ]
     },
     {
       "date": "2026-02-02",
       "time": "17:59",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "1E1E18",
+        "628AD4"
+      ]
     },
     {
       "date": "2026-02-06",
       "time": "23:41",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "2C361D"
+      ]
     },
     {
       "date": "2026-02-12",
       "time": "13:34",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "B39B3E",
+        "F72FC0"
+      ]
     },
     {
       "date": "2026-02-13",
       "time": "14:30",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "5E02BC"
+      ]
     },
     {
       "date": "2026-02-14",
       "time": "11:04",
-      "from": "sara",
-      "colors": []
+      "from": "gael",
+      "colors": [
+        "F5F0B6"
+      ]
     },
     {
       "date": "2026-02-14",
       "time": "22:19",
-      "from": "noa",
-      "colors": []
+      "from": "olga",
+      "colors": [
+        "09BF44",
+        "182FBB"
+      ]
     },
     {
       "date": "2026-02-15",
       "time": "16:07",
-      "from": "oriol",
-      "colors": []
+      "from": "aina",
+      "colors": [
+        "074E3E",
+        "D66C47"
+      ]
     },
     {
       "date": "2026-02-16",
       "time": "09:46",
-      "from": "oriol",
-      "colors": []
+      "from": "aina",
+      "colors": [
+        "8C2CDF",
+        "69A7DF",
+        "B5F8BB"
+      ]
     },
     {
       "date": "2026-02-20",
       "time": "14:04",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "7B6F45",
+        "2E5A21",
+        "104B57"
+      ]
     },
     {
       "date": "2026-02-24",
       "time": "13:54",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "B89C51",
+        "4396E2"
+      ]
     },
     {
       "date": "2026-03-01",
       "time": "17:32",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "400AA9"
+      ]
     },
     {
       "date": "2026-03-02",
       "time": "11:57",
-      "from": "jan",
-      "colors": []
+      "from": "mia",
+      "colors": [
+        "B21D4B",
+        "02AADF"
+      ]
     },
     {
       "date": "2026-03-03",
       "time": "11:39",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "233DAC",
+        "4E0DD9"
+      ]
     },
     {
       "date": "2026-03-03",
       "time": "15:34",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "334297"
+      ]
     },
     {
       "date": "2026-03-06",
       "time": "21:44",
-      "from": "hugo",
-      "colors": []
+      "from": "oriol",
+      "colors": [
+        "47851E",
+        "76E169"
+      ]
     },
     {
       "date": "2026-03-07",
       "time": "11:14",
-      "from": "sara",
-      "colors": []
+      "from": "gael",
+      "colors": [
+        "A4E10A",
+        "D60C10"
+      ]
     },
     {
       "date": "2026-03-08",
       "time": "10:06",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "20A5C5",
+        "428CB5"
+      ]
     },
     {
       "date": "2026-03-15",
       "time": "12:49",
-      "from": "irene",
-      "colors": []
+      "from": "clara",
+      "colors": [
+        "FAC67F",
+        "3EF546",
+        "31F6CC"
+      ]
     },
     {
       "date": "2026-03-19",
       "time": "10:39",
-      "from": "sara",
-      "colors": []
+      "from": "gael",
+      "colors": [
+        "7F8FAA",
+        "3839B4",
+        "22E66D"
+      ]
     },
     {
       "date": "2026-03-21",
       "time": "22:21",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "E289F7",
         "EA1370"
@@ -476,85 +1521,87 @@
     {
       "date": "2026-03-24",
       "time": "17:27",
-      "from": "bruno",
-      "colors": []
-    },
-    {
-      "date": "2026-03-26",
-      "time": "08:32",
-      "from": "vera",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "06D0EA",
+        "E938D6"
+      ]
     },
     {
       "date": "2026-03-28",
       "time": "14:50",
-      "from": "iris",
-      "colors": []
+      "from": "lola",
+      "colors": [
+        "2096DA",
+        "29C674"
+      ]
     },
     {
       "date": "2026-04-06",
       "time": "16:48",
-      "from": "pau",
-      "colors": []
+      "from": "quim",
+      "colors": [
+        "DFDD84",
+        "0BA379",
+        "9F52B2"
+      ]
     },
     {
       "date": "2026-04-06",
       "time": "18:52",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "A7F097",
+        "4CF004"
+      ]
     },
     {
       "date": "2026-04-13",
       "time": "15:37",
-      "from": "rita",
-      "colors": []
+      "from": "roc",
+      "colors": [
+        "FD5186"
+      ]
     },
     {
       "date": "2026-04-15",
       "time": "12:49",
-      "from": "júlia",
-      "colors": []
-    },
-    {
-      "date": "2026-04-15",
-      "time": "12:51",
-      "from": "olga",
-      "colors": []
-    },
-    {
-      "date": "2026-04-15",
-      "time": "12:51",
-      "from": "olga",
-      "colors": []
+      "from": "hugo",
+      "colors": [
+        "92B61B",
+        "FAAE25"
+      ]
     },
     {
       "date": "2026-04-19",
       "time": "16:04",
-      "from": "quim",
-      "colors": []
+      "from": "pau",
+      "colors": [
+        "6DE5CC",
+        "AF141F"
+      ]
     },
     {
       "date": "2026-04-20",
       "time": "23:46",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "B7328B"
+      ]
     },
     {
       "date": "2026-04-22",
       "time": "17:02",
-      "from": "bruno",
-      "colors": []
+      "from": "rita",
+      "colors": [
+        "85DE67",
+        "08EB63"
+      ]
     },
     {
       "date": "2026-04-22",
       "time": "18:21",
-      "from": "irene",
-      "colors": []
-    },
-    {
-      "date": "2026-04-22",
-      "time": "18:21",
-      "from": "irene",
+      "from": "clara",
       "colors": [
         "12344A",
         "309433"
@@ -563,13 +1610,7 @@
     {
       "date": "2026-04-29",
       "time": "12:15",
-      "from": "hugo",
-      "colors": []
-    },
-    {
-      "date": "2026-04-29",
-      "time": "12:15",
-      "from": "hugo",
+      "from": "oriol",
       "colors": [
         "82B9B8",
         "87001E"
@@ -578,37 +1619,53 @@
     {
       "date": "2026-05-03",
       "time": "13:41",
-      "from": "olga",
-      "colors": []
+      "from": "greta",
+      "colors": [
+        "EE0710",
+        "E785BB"
+      ]
     },
     {
       "date": "2026-05-03",
       "time": "13:49",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "6E54DA"
+      ]
     },
     {
       "date": "2026-05-03",
       "time": "13:49",
-      "from": "clara",
-      "colors": []
+      "from": "noa",
+      "colors": [
+        "6E54DA"
+      ]
     },
     {
       "date": "2026-05-03",
       "time": "17:32",
-      "from": "quim",
-      "colors": []
+      "from": "pau",
+      "colors": [
+        "C929C3",
+        "B7F476"
+      ]
     },
     {
       "date": "2026-05-04",
       "time": "00:15",
-      "from": "pol",
-      "colors": []
+      "from": "emma",
+      "colors": [
+        "1EF1A3",
+        "218DCA",
+        "06E080",
+        "D39031",
+        "78DCB4"
+      ]
     },
     {
       "date": "2026-05-24",
       "time": "17:55",
-      "from": "iris",
+      "from": "lola",
       "colors": [
         "BF9761",
         "1F2663"
@@ -617,7 +1674,7 @@
     {
       "date": "2026-05-30",
       "time": "13:09",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "9A2C42",
         "C32712"
@@ -626,7 +1683,7 @@
     {
       "date": "2026-05-30",
       "time": "23:32",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "044CCB",
         "6E389B",
@@ -636,7 +1693,7 @@
     {
       "date": "2026-06-03",
       "time": "14:17",
-      "from": "jan",
+      "from": "mia",
       "colors": [
         "E2ECDF",
         "76ECA7"
@@ -645,7 +1702,7 @@
     {
       "date": "2026-06-03",
       "time": "14:19",
-      "from": "nil",
+      "from": "jan",
       "colors": [
         "E38DFD",
         "4E22E1"
@@ -654,7 +1711,7 @@
     {
       "date": "2026-06-05",
       "time": "15:20",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "BBF3E9",
         "300ACD",
@@ -665,7 +1722,7 @@
     {
       "date": "2026-06-10",
       "time": "14:15",
-      "from": "lola",
+      "from": "iris",
       "colors": [
         "A40946",
         "938B59"
@@ -674,7 +1731,7 @@
     {
       "date": "2026-06-14",
       "time": "11:45",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "F7D650",
         "E774BD"
@@ -683,7 +1740,7 @@
     {
       "date": "2026-07-06",
       "time": "10:10",
-      "from": "jan",
+      "from": "mia",
       "colors": [
         "E7642D",
         "45B390"
@@ -692,7 +1749,7 @@
     {
       "date": "2026-07-06",
       "time": "11:23",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "110166",
         "37EACF",
@@ -702,7 +1759,7 @@
     {
       "date": "2026-07-07",
       "time": "13:38",
-      "from": "iris",
+      "from": "lola",
       "colors": [
         "D4534B",
         "2B2D92"
@@ -720,7 +1777,7 @@
     {
       "date": "2026-07-31",
       "time": "15:24",
-      "from": "pau",
+      "from": "quim",
       "colors": [
         "EE79A5"
       ]
@@ -737,7 +1794,7 @@
     {
       "date": "2026-09-14",
       "time": "15:07",
-      "from": "bruno",
+      "from": "rita",
       "colors": [
         "E76B88",
         "BB7911"
@@ -746,7 +1803,7 @@
     {
       "date": "2026-09-17",
       "time": "20:18",
-      "from": "clara",
+      "from": "noa",
       "colors": [
         "0D9869"
       ]
@@ -754,7 +1811,7 @@
     {
       "date": "2026-09-22",
       "time": "09:37",
-      "from": "aina",
+      "from": "dani",
       "colors": [
         "8F551E",
         "579B27"
@@ -763,7 +1820,7 @@
     {
       "date": "2026-09-26",
       "time": "09:50",
-      "from": "pau",
+      "from": "quim",
       "colors": [
         "D033A6"
       ]
@@ -771,7 +1828,7 @@
     {
       "date": "2026-09-28",
       "time": "20:46",
-      "from": "bruno",
+      "from": "rita",
       "colors": [
         "8871AC",
         "28CB5E"
@@ -780,7 +1837,7 @@
     {
       "date": "2026-09-28",
       "time": "20:47",
-      "from": "bruno",
+      "from": "rita",
       "colors": [
         "F08886"
       ]
@@ -788,7 +1845,7 @@
     {
       "date": "2026-10-01",
       "time": "10:25",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "ED9B5D"
       ]
@@ -796,7 +1853,7 @@
     {
       "date": "2026-10-01",
       "time": "11:28",
-      "from": "oriol",
+      "from": "aina",
       "colors": [
         "B1589B",
         "A5EBEC",
@@ -825,7 +1882,7 @@
     {
       "date": "2026-10-05",
       "time": "13:01",
-      "from": "greta",
+      "from": "júlia",
       "colors": [
         "2936BF",
         "7779E4"
@@ -834,7 +1891,7 @@
     {
       "date": "2026-10-05",
       "time": "13:02",
-      "from": "greta",
+      "from": "júlia",
       "colors": [
         "19AE7A"
       ]
@@ -842,7 +1899,7 @@
     {
       "date": "2026-10-06",
       "time": "11:51",
-      "from": "gael",
+      "from": "nora",
       "colors": [
         "098DB5",
         "9862D6"
@@ -851,7 +1908,7 @@
     {
       "date": "2026-10-07",
       "time": "19:49",
-      "from": "lola",
+      "from": "iris",
       "colors": [
         "A61EA4"
       ]
@@ -859,7 +1916,7 @@
     {
       "date": "2026-10-08",
       "time": "13:43",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "782885"
       ]
@@ -867,7 +1924,7 @@
     {
       "date": "2026-10-09",
       "time": "21:38",
-      "from": "vera",
+      "from": "pol",
       "colors": [
         "5A497A",
         "BEDC79"
@@ -884,7 +1941,7 @@
     {
       "date": "2026-10-17",
       "time": "16:57",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "5E95F7",
         "5E767E",
@@ -894,7 +1951,7 @@
     {
       "date": "2026-10-18",
       "time": "15:34",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "BCF933",
         "B903BE",
@@ -904,7 +1961,7 @@
     {
       "date": "2026-10-18",
       "time": "15:34",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "52106B",
         "2BFD1B",
@@ -914,7 +1971,7 @@
     {
       "date": "2026-10-21",
       "time": "02:29",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "BD3266"
       ]
@@ -922,7 +1979,7 @@
     {
       "date": "2026-10-23",
       "time": "18:46",
-      "from": "quim",
+      "from": "pau",
       "colors": [
         "069938",
         "C2E917"
@@ -931,7 +1988,7 @@
     {
       "date": "2026-10-24",
       "time": "17:35",
-      "from": "quim",
+      "from": "pau",
       "colors": [
         "4890C8",
         "D65D07",
@@ -942,7 +1999,7 @@
     {
       "date": "2026-11-04",
       "time": "14:16",
-      "from": "jan",
+      "from": "mia",
       "colors": [
         "18C24A",
         "5B183A"
@@ -951,7 +2008,7 @@
     {
       "date": "2026-11-07",
       "time": "13:38",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "00E7C5",
         "20A8A4",
@@ -961,7 +2018,7 @@
     {
       "date": "2026-11-13",
       "time": "15:41",
-      "from": "clara",
+      "from": "noa",
       "colors": [
         "7A4F6A"
       ]
@@ -969,7 +2026,7 @@
     {
       "date": "2026-11-13",
       "time": "15:42",
-      "from": "clara",
+      "from": "noa",
       "colors": [
         "FE3653"
       ]
@@ -977,7 +2034,7 @@
     {
       "date": "2026-11-13",
       "time": "16:01",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "5F5DAB",
         "85734A"
@@ -986,7 +2043,7 @@
     {
       "date": "2026-11-20",
       "time": "13:46",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "CEB492",
         "3E4761",
@@ -996,7 +2053,7 @@
     {
       "date": "2026-11-21",
       "time": "23:08",
-      "from": "olga",
+      "from": "greta",
       "colors": [
         "43E19B",
         "8B33CF"
@@ -1005,7 +2062,7 @@
     {
       "date": "2026-11-24",
       "time": "10:41",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "B3C50C"
       ]
@@ -1013,7 +2070,7 @@
     {
       "date": "2026-11-24",
       "time": "15:41",
-      "from": "rita",
+      "from": "roc",
       "colors": [
         "083BA4"
       ]
@@ -1021,7 +2078,7 @@
     {
       "date": "2026-11-27",
       "time": "19:56",
-      "from": "clara",
+      "from": "noa",
       "colors": [
         "A06DF4",
         "61BB37"
@@ -1030,7 +2087,7 @@
     {
       "date": "2026-12-01",
       "time": "11:33",
-      "from": "mia",
+      "from": "nil",
       "colors": [
         "E18FAE",
         "C40CF0"
@@ -1039,7 +2096,7 @@
     {
       "date": "2026-12-06",
       "time": "11:01",
-      "from": "nil",
+      "from": "jan",
       "colors": [
         "FF9CDC",
         "3766C1"
@@ -1048,7 +2105,7 @@
     {
       "date": "2026-12-07",
       "time": "11:42",
-      "from": "hugo",
+      "from": "oriol",
       "colors": [
         "BC1705"
       ]
@@ -1056,7 +2113,7 @@
     {
       "date": "2026-12-07",
       "time": "13:20",
-      "from": "greta",
+      "from": "júlia",
       "colors": [
         "F90368",
         "3ABB54",
@@ -1068,7 +2125,7 @@
     {
       "date": "2026-12-09",
       "time": "14:23",
-      "from": "sara",
+      "from": "gael",
       "colors": [
         "0845B1"
       ]
