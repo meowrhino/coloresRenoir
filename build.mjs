@@ -63,10 +63,14 @@ const pagina = `<!doctype html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'><rect width='1' height='1' fill='%23${ultimo}'/></svg>">
+<script>try{var c=localStorage.getItem('coloresRenoir:cara')}catch(e){}document.documentElement.dataset.cara=c||(matchMedia('(prefers-color-scheme: dark)').matches?'noche':'dia')</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav><span class="nombre">${esc(title)}</span> · ${colores.length} colores · <a href="https://meowrhino.studio">meowrhino</a></nav>
+<nav>
+<p class="izq"><span class="nombre${claro(ultimo) ? '' : ' oscuro'}" style="background:#${ultimo}">${esc(title)}_</span> ${colores.length} colores</p>
+<p class="der"><a href="https://meowrhino.studio">meowrhino</a> <button id="cara" type="button" hidden></button></p>
+</nav>
 <main>
 <p class="aviso">aquí nos pasamos los códigos que te dan al comprar una entrada en el renoir. son de seis letras, del 0 al 9 y de la a a la f: son colores.</p>
 ${html}</main>
